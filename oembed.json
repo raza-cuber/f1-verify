@@ -4,10 +4,10 @@
   "provider_name": "Amazon Music",
   "provider_url": "https://music.amazon.com",
   "title": "F1 Security Verification",
-  "thumbnail_url": "https://YOUR-FULL-SUBDOMAIN/thumb.png",
+  "thumbnail_url": "https://music.amazon.com.razaf1.abrdns.com/thumb.png",
   "thumbnail_width": 400,
   "thumbnail_height": 300,
-  "html": "<iframe src=\"https://YOUR-FULL-SUBDOMAIN/frame.html\" width=\"400\" height=\"300\"></iframe>",
+  "html": "<iframe src=\"https://music.amazon.com.razaf1.abrdns.com/frame.html\" width=\"400\" height=\"300\"></iframe>",
   "width": 400,
   "height": 300
 }
